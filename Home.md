@@ -6,7 +6,7 @@ Welcome to the ktor-rabbitmq wiki!
 
 ktor-rabbitmq is hosted on JitPack, to use it in your project you have to:
 
-Add JitPack to the END of your repositories:
+Add JitPack at the END of your repositories:
 
 ```kotlin
 allprojects {

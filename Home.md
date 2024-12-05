@@ -2,25 +2,10 @@ Welcome to the ktor-rabbitmq wiki!
 
 # Gradle configuration
 
-[![](https://jitpack.io/v/JUtupe/ktor-rabbitmq.svg)](https://jitpack.io/#JUtupe/ktor-rabbitmq)
-
-ktor-rabbitmq is hosted on JitPack, to use it in your project you have to:
-
-Add JitPack at the END of your repositories:
+ktor-rabbitmq is hosted on GitHub Packages, to use it in your project you have to add these dependencies to your module:
 
 ```kotlin
-allprojects {
-    repositories {
-        ...
-        maven { url 'https://jitpack.io' }
-    }
-}
-```
-
-Add these dependencies to your module:
-
-```kotlin
-implementation "com.github.JUtupe:ktor-rabbitmq:$ktor_rabbitmq_version"
+implementation "pl.jutupe:ktor-rabbitmq:$ktor_rabbitmq_version"
 implementation "com.rabbitmq:amqp-client:$rabbitmq_version"
 ```
 
